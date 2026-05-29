@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Runtime data / logs produced by the proxy
+calls.jsonl
+*.log
+
+# OS
+.DS_Store
